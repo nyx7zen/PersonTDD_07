@@ -1,0 +1,5 @@
+if(EXISTS "C:/DEV/week1_day3/PersonTDD_07/build/person_test[1]_tests.cmake")
+  include("C:/DEV/week1_day3/PersonTDD_07/build/person_test[1]_tests.cmake")
+else()
+  add_test(person_test_NOT_BUILT person_test_NOT_BUILT)
+endif()

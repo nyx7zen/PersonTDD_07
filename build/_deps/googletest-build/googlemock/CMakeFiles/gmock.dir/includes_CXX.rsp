@@ -1,0 +1,1 @@
+-I"C:/DEV/week1_day3/PersonTDD_07/build/_deps/googletest-src/googlemock/include" -I"C:/DEV/week1_day3/PersonTDD_07/build/_deps/googletest-src/googlemock" -isystem "C:/DEV/week1_day3/PersonTDD_07/build/_deps/googletest-src/googletest/include" -isystem "C:/DEV/week1_day3/PersonTDD_07/build/_deps/googletest-src/googletest"
